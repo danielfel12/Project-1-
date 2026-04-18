@@ -1,3 +1,9 @@
-/index.html
-/manifest.json
-/netlify/functions/*.js
+index.html
+manifest.json
+
+netlify/
+   functions/
+      health.js
+      whoop-auth.js
+      whoop-callback.js
+      whoop-today.js
